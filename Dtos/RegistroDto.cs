@@ -4,5 +4,14 @@ namespace PetMatchApi.Dtos
     // (ver documento de la actividad para la lista completa).
     public class RegistroDto
     {
-    }
+    public string Nombre { get; set; } = "";
+    public string Email { get; set; } = "";
+    public string Password { get; set; } = "";
+    public string Telefono { get; set; } = "";
+    public string Ciudad { get; set; } = "";
+    public string TipoUsuario { get; set; } = "";
 }
+
+     
+    
+
